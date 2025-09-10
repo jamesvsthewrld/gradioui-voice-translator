@@ -9,10 +9,6 @@ Voice Translator is a Gradio-powered web application that transcribes English sp
 - **Text-to-Speech**: Generates audio files for each translation using ElevenLabs.
 - **Interactive UI**: Record your voice and instantly receive translated audio and text.
 
-## Demo
-
-![Demo Screenshot](demo_screenshot.png)
-
 ## Installation
 
 1. **Clone the repository**
